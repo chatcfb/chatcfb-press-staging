@@ -1,0 +1,19 @@
+{
+  "handoff_id": "BOWL-2026-401874403-RECAP-EXAMPLE",
+  "revision": 1,
+  "title": "[EXAMPLE DATA] Kennesaw State beats Tulsa 27-20 in the Salute to Veterans Bowl",
+  "slug": "example-kennesaw-state-vs-tulsa-salute-to-veterans-bowl-recap-2026",
+  "meta_title": "[EXAMPLE] Kennesaw State vs. Tulsa Bowl Recap | ChatCFB",
+  "meta_description": "EXAMPLE DATA, format test only. Real recaps follow this layout: final score, how it was won, plays that swung it, scoring drives, leaders and what's next.",
+  "keywords": [
+    "Kennesaw State",
+    "Tulsa",
+    "Salute to Veterans Bowl",
+    "college football bowl recap",
+    "__machine:game_id:401874403",
+    "__machine:article_type:bowl_recap"
+  ],
+  "excerpt": "EXAMPLE DATA. Format test for the postgame recap: final score, how it was won, the plays that swung it and every scoring drive.",
+  "content_type": "blog_post",
+  "pod": "Bowl Recaps"
+}
